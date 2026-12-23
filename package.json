@@ -70,7 +70,7 @@
     "ts-jest": "29.4.15",
     "ts-node": "10.9.2",
     "tsx": "4.23.16",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
     "xo": "5.0.1"
   },
   "peerDependencies": {
